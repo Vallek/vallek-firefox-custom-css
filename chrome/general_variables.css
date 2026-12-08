@@ -1,0 +1,8 @@
+/* Roll back round corners */
+:root {
+  --border-radius-xlarge: 8px !important; /* Default Nova value was 24px */
+  --border-radius-large: 8px !important; /* Default Nova value was 16px */
+  --border-radius-medium: 8px !important; /* Default Nova value was 12px */
+  --border-radius-circle: 8px !important; /* Default Nova value was 9999px */
+  --panel-menuitem-border-radius: 4px !important; /* Default Nova value was 16px */
+}
